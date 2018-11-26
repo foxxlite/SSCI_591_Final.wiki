@@ -1,6 +1,6 @@
-# Welcome to the SSCI_591_Final wiki!#
+# Welcome to the SSCI_591_Final wiki!
 
-## Features on the way...## 
+## Features on the way...
 
 1. Point clustering
 2. Show point data in sidebar
